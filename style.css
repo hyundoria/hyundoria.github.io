@@ -229,3 +229,8 @@ html[lang="en"] .lang-toggle [data-l="en"], html[lang="ko"] .lang-toggle [data-l
 html.inverted .theme-toggle .sun { display: block; }
 html.inverted .theme-toggle .moon { display: none; }
 @media (max-width: 600px) { .menu { align-items: center; gap: 22px; } .menu a.lang-toggle { margin-left: auto; } .theme-toggle { margin-left: -12px; } }
+
+/* 버튼을 메뉴 글자(한 줄 높이 1.8rem)의 세로 중앙에 맞춤 */
+.menu a.lang-toggle { align-self: flex-start; height: 26px; align-items: stretch; margin-top: calc(.9rem - 13px); }
+.menu a.lang-toggle span { display: flex; align-items: center; padding: 0 10px; }
+.theme-toggle { align-self: flex-start; margin-top: calc(.9rem - 15px); }
