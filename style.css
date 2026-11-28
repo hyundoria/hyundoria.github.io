@@ -3,9 +3,9 @@
   --muted: #6b6b6b;
   --faint: #b5b5b5;
   --line: #e4e4e4;
-  --accent: #d62828;   /* 포인트 컬러: 빨강 — 선, 점, 테두리 */
-  --link: #d62828;     /* 글자용 빨강 */
-  --soft: #fdeced;     /* 옅은 빨강 배경 */
+  --accent: #1f3a8a;   /* 포인트 컬러: 남색 — 선, 점, 테두리 */
+  --link: #1f3a8a;     /* 글자용 남색 */
+  --soft: #eef2fb;     /* 옅은 남색 배경 */
   --bg: #ffffff;
   --font: "Outfit", "Pretendard Variable", Pretendard, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
