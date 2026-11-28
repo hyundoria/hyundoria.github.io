@@ -216,3 +216,16 @@ html[lang="en"] .lang-toggle [data-l="en"], html[lang="ko"] .lang-toggle [data-l
 @media (max-width: 600px) { .lang-toggle { margin-left: auto; } }
 .menu a.lang-toggle { padding: 0; border: 1px solid var(--accent); color: var(--link); }
 .menu a.lang-toggle:hover span:not([data-l]) { text-decoration: none; }
+
+/* 다크 모드 버튼 (KO/EN 옆) */
+.theme-toggle {
+  align-self: center; display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; margin-left: -20px;
+  border: 1px solid var(--accent); border-radius: 50%; background: none; color: var(--link); cursor: pointer;
+  transition: background .15s, color .15s;
+}
+.theme-toggle:hover { background: var(--accent); color: #fff; }
+.theme-toggle svg { width: 15px; height: 15px; display: block; }
+.theme-toggle .sun { display: none; }
+html.inverted .theme-toggle .sun { display: block; }
+html.inverted .theme-toggle .moon { display: none; }
+@media (max-width: 600px) { .menu { align-items: center; gap: 22px; } .menu a.lang-toggle { margin-left: auto; } .theme-toggle { margin-left: -12px; } }

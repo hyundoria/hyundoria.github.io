@@ -15,19 +15,23 @@ document.querySelectorAll('.entry.has-more').forEach((el) => {
   });
 });
 
-// 이스터 에그: 흑백 반전 (선택 상태 기억)
-const btn = document.getElementById('invert');
-if (localStorage.getItem('inverted') === '1') document.documentElement.classList.add('inverted');
-if (btn) {
-  const label = () => {
-    btn.textContent = document.documentElement.classList.contains('inverted')
-      ? 'back to white?' : 'black or white?';
-  };
-  label();
-  btn.addEventListener('click', () => {
-    const on = document.documentElement.classList.toggle('inverted');
-    localStorage.setItem('inverted', on ? '1' : '0');
-    label();
+// 다크 모드: 상단 버튼(.theme-toggle)과 하단 이스터 에그(#invert)가 같은 상태를 공유 (선택 기억)
+const rootEl = document.documentElement;
+if (localStorage.getItem('inverted') === '1') rootEl.classList.add('inverted');
+const eggBtn = document.getElementById('invert');
+const sync = () => {
+  const dark = rootEl.classList.contains('inverted');
+  if (eggBtn) eggBtn.textContent = dark ? 'back to white?' : 'black or white?';
+  document.querySelectorAll('.theme-toggle').forEach((b) => {
+    b.setAttribute('aria-pressed', dark ? 'true' : 'false');
+    b.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
   });
-}
-
+};
+document.querySelectorAll('.theme-toggle, #invert').forEach((b) => {
+  b.addEventListener('click', () => {
+    const on = rootEl.classList.toggle('inverted');
+    localStorage.setItem('inverted', on ? '1' : '0');
+    sync();
+  });
+});
+sync();
