@@ -7,6 +7,8 @@
   --link: #034ea2;     /* 글자용 CNU Blue */
   --soft: #e8eff8;     /* 옅은 CNU Blue 배경 */
   --bg: #ffffff;
+  --card: #ffffff;
+  --top-bg: rgba(255, 255, 255, .92);
   --font: "Outfit", "Pretendard Variable", Pretendard, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -28,7 +30,7 @@ b, strong { font-weight: 600; }
 .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
 
 /* ===== 상단 ===== */
-.top { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); z-index: 10; }
+.top { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--top-bg); backdrop-filter: blur(8px); z-index: 10; }
 .top .wrap { display: flex; align-items: baseline; gap: 28px; padding-top: 24px; padding-bottom: 18px; }
 .brand { font-size: 1.25rem; font-weight: 600; color: var(--text); text-decoration: none; }
 .menu { margin-left: auto; display: flex; gap: 30px; font-size: 1rem; }
@@ -113,7 +115,7 @@ ul { margin: 0 0 22px; padding-left: 20px; }
 .entries { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
 .entry {
   position: relative; padding: 16px 20px;
-  border: 1px solid var(--line); border-radius: 12px; background: #fff;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--card);
   transition: border-color .2s, transform .2s;
 }
 .entry:hover { border-color: var(--accent); transform: translateY(-2px); }
@@ -157,9 +159,21 @@ ul { margin: 0 0 22px; padding-left: 20px; }
   font: 400 .8rem var(--font); color: var(--faint); letter-spacing: .02em;
 }
 .invert-btn:hover { color: var(--muted); }
-html.inverted { filter: invert(1); background: #fff; }
-html.inverted .photo img { filter: invert(1) grayscale(1); }
-html.inverted .photo:hover img { filter: invert(1); }
+/* 다크 모드: 배경·글자만 바꾸고 강조색은 남색(CNU Blue 계열) 유지 */
+html.inverted {
+  --text: #ececec;
+  --muted: #9a9a9a;
+  --faint: #5a5a5a;
+  --line: #2a2a2a;
+  --bg: #0f0f10;
+  --card: #151517;
+  --top-bg: rgba(15, 15, 16, .92);
+  --accent: #2f6fc4;   /* CNU Blue를 어두운 배경에서 읽히도록 살짝 밝힌 톤 */
+  --link: #5b93dc;
+  --soft: #14243b;
+  color-scheme: dark;
+}
+html.inverted body { transition: background .3s, color .3s; }
 
 /* 스크롤 등장 */
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
