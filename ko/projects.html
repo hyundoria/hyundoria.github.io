@@ -38,9 +38,9 @@
         <time>2026.08 – 2026.11</time>
       </div>
       <div class="project-meta">2026 데이터+AI 크리에이터 캠프</div>
-      <p>119 신고 통화 녹음을 분석하는 모델을 만들었습니다. 음성으로 각 발화가 신고자인지 119 대원인지 분류하고, 통화 전사 텍스트로 증상 9종을 멀티라벨로 예측했습니다. 증상 모델은 QLoRA로 미세조정한 Qwen3-4B와 팀원 모델을 증상별 가중치로 앙상블했습니다.</p>
+      <p>119 신고 통화 녹음을 분석하는 모델을 만들었습니다. 음성으로 각 발화가 신고자인지 119 대원인지 분류하고, 통화 전사 텍스트로 증상 9종을 멀티라벨로 예측했습니다. 증상 모델은 LLM 기반 분류기와 팀원 모델을 증상별 가중치로 앙상블했습니다.</p>
       <div class="project-foot">
-        <ul class="stack"><li>PyTorch</li><li>Qwen3-4B</li><li>QLoRA</li><li>Whisper</li><li>wav2vec 2.0</li></ul>
+        <ul class="stack"><li>Qwen3-8B</li><li>RoBERTa</li><li>Whisper</li><li>wav2vec 2.0</li><li>WavLM</li></ul>
         
       </div>
     </li>
@@ -52,7 +52,7 @@
       <div class="project-meta">2026 AI·SW중심대학 디지털 경진대회 · AI 부문</div>
       <p>AI 코딩 에이전트의 현재 사용자 발화, 직전 행동과 실행 결과, 세션 상태를 보고 다음 행동(14종)을 예측했습니다. mmBERT 기반 pair 입력 분류기에 long-context, TAPT, R-Drop, EMA를 적용하고 여러 모델을 앙상블했으며, 지식증류·vocab pruning·early-exit 추론으로 제출 용량 1GB·추론 10분 제한을 맞췄습니다. 예선 Private 리더보드 1위, 본선 1위를 기록했습니다.</p>
       <div class="project-foot">
-        <ul class="stack"><li>PyTorch</li><li>mmBERT</li><li>Knowledge Distillation</li><li>Ensemble</li><li>Model Compression</li></ul>
+        <ul class="stack"><li>mmBERT</li><li>Knowledge Distillation</li><li>Ensemble</li><li>Model Compression</li></ul>
         <a class="project-links" href="https://github.com/Dacon-2026" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
       </div>
     </li>
@@ -64,7 +64,7 @@
       <div class="project-meta">KoMaP 2026 · 고탄성 알루미늄 합금 이미지 상 분할 인공지능 모델 개발 대회</div>
       <p>광학 현미경 이미지의 각 픽셀을 Al₃Ni, Primary Si, Al, Eutectic Si 네 상으로 분할했습니다. 최종 제출 모델은 ResNet34, EfficientNet-B4, HRNet-W48 등 13개 모델을 상별로 결합하고 전문가 모델과 CNN 보정기를 더한 구조로, 검증셋 image mIoU 80.78%를 기록했습니다.</p>
       <div class="project-foot">
-        <ul class="stack"><li>PyTorch</li><li>Semantic Segmentation</li><li>EfficientNet</li><li>HRNet</li><li>Ensemble</li></ul>
+        <ul class="stack"><li>Semantic Segmentation</li><li>EfficientNet</li><li>HRNet</li><li>Ensemble</li></ul>
         <a class="project-links" href="https://github.com/hyundoria/komap2026" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
       </div>
     </li>
