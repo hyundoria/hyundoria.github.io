@@ -267,3 +267,4 @@ html.inverted .theme-toggle .moon { display: none; }
 }
 
 .pub .author sup { font-size: .7em; }
+.project-link-group { display: inline-flex; gap: 14px; }
