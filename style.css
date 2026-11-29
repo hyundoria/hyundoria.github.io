@@ -266,5 +266,4 @@ html.inverted .theme-toggle .moon { display: none; }
   .menu a:not(.lang-toggle) { margin-right: 14px; font-size: .95rem; }
 }
 
-.pub .tldr { font-size: .92rem; color: var(--muted); margin-top: 8px; line-height: 1.7; }
 .pub .author sup { font-size: .7em; }
